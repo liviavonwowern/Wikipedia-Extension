@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "WikiSnap – Wikipedia Summaries",
+  "version": "1.0",
+  "description": "Search any topic and get an instant Wikipedia summary.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WikiSnap"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://en.wikipedia.org/*"
+  ]
+}
